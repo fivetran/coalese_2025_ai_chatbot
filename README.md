@@ -34,7 +34,7 @@ Select your database which contains a git repository with `bot.py` file. While t
 
 ### Step 6: Ask your ChatBot something about your data
 Ask the Chatbot questions about your data! Here are some examples:
-
+```
 1. Customer Journey & Health
 - Which customers are showing signs of churn risk?
 - Show me the top pain points mentioned by customers during renewals.
@@ -65,6 +65,6 @@ Ask the Chatbot questions about your data! Here are some examples:
 7. Additional Questions
 - How does we handle customer escalations from sales promise → support issue → engineering fix?
 - Tell me the full story of the SLA Plus rollout from customer request to deployment.
-
+```
 ### Step 7: High Five!
 You did it! You have added quickstart data models in Fivetran to create curated, structured datasets that make your AI Chatbot more effecient.
