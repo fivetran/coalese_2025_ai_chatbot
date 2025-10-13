@@ -14,34 +14,26 @@ Your laptop should have:
 - Fivetran
 - Snowflake
 - GitHub (this repo)
-- (Survey Tab)[https://docs.google.com/forms/d/e/1FAIpQLSctVZl4YIFiRc0nnnGNcbZwgFi5c5mifPmaFC-gqjHxtoELkw/viewform?usp=sharing&ouid=115295756955728302501]
+- [Survey Tab](https://docs.google.com/forms/d/e/1FAIpQLSctVZl4YIFiRc0nnnGNcbZwgFi5c5mifPmaFC-gqjHxtoELkw/viewform?usp=sharing&ouid=115295756955728302501)
 
 ### Step 2: When prompted, open Fivetran and click around
 You will see your 3 connections to Hubspot, Jira, and Zendesk. These connections load raw data into your bronze layer in Snowflake.
 
-### ✨ Step 3: Activate Quickstart Data Model for RAG Unified Document
+### Step 3: Activate Quickstart Data Model for RAG Unified Document
 We want Fivetran to also model my bronze data, and promote curated datasets (including my RAG document) into silver and gold layers.
 
-Navigate to the **Transformations** section of Fivetran and select **Add Transformation**. Click **Quickstart** and then **Multi-Source** for the package type.
-
-
+Navigate to the **Transformations** section of Fivetran and select **Add Transformation**. Click **Quickstart** and then **Multi-Source** for the package type. We will be using the Unified RAG.
 
 ### Step 4: Open Snowflake and look at the document
-It's time to bring this project to life! This command will start the local development server. You should see a success message and a local URL to open in your browser.
-
-```bash
-npm run dev
+```
+select * from dbt_con_twenty_five.demo_0.rag__unified_document
 ```
 
-### Step 5: Create Streamlit App
-Before we go any further, let's make sure all the gears are turning correctly. Running the tests will ensure that the core logic is as solid as a rock golem.
-
-```bash
-npm test
-```
+### Step 5: Create Streamlit App From Repository
+Select your database which contains a git repository with `bot.py` file. While this loads let's fill out a quick survey!
 
 ### Step 6: Ask your ChatBot something about your data
-This chatbot has only the context that we.
+Ask the Chatbot questions about your data! Here are some examples:
 
 1. Customer Journey & Health
 - Which customers are showing signs of churn risk?
@@ -74,10 +66,5 @@ This chatbot has only the context that we.
 - How does we handle customer escalations from sales promise → support issue → engineering fix?
 - Tell me the full story of the SLA Plus rollout from customer request to deployment.
 
-### 🛰️ Step 7: Launch the Rocket (Deploy to Production)
-The moment of truth! Deploy your bundled application to your favorite hosting service. May your uptime be high and your latency low. Houston, we have liftoff!
-
-*This step is highly dependent on your hosting provider, so follow their amazing docs!*
-
-### 💖 Step 8: High Five! (Contribute and Share)
-You did it! You're officially a part of Project Awesome Sauce. Now go forth and build amazing things. If you have an idea for an improvement, feel free to open an issue or submit a pull request. We love contributions!
+### Step 7: High Five!
+You did it! You have added quickstart data models in Fivetran to create curated, structured datasets that make your AI Chatbot more effecient.
